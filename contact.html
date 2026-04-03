@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMOSCO Portfolio | Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0f1c;
+      color: #ffffff;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    #background-pattern {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-image: url('https://web.archive.org/web/20211201181512im_/https://jigarsable.vercel.app/static/media/particles.6e30a59a.png');
+      background-size: cover;
+      opacity: 0.2;
+      filter: invert(1);
+    }
+
+    /* --- NAVBAR (HINDI BINAGO) --- */
+    nav {
+      padding: 0 10%;
+      height: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(10, 15, 28, 0.95);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 2000;
+      border-bottom: 1px solid rgba(0, 247, 255, 0.2);
+      backdrop-filter: blur(15px);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .logo span { color: #00f7ff; margin-left: 5px; }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .nav-links li a:hover, .nav-links li a.active {
+      color: #00f7ff;
+    }
+
+    .menu-btn {
+      display: none;
+      font-size: 25px;
+      cursor: pointer;
+      color: #00f7ff;
+    }
+
+    /* --- CONTACT SECTION --- */
+    .contact-section {
+      padding: 120px 10% 100px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .section-title {
+      font-size: 2.8rem;
+      color: #ff7b00;
+      margin-bottom: 50px;
+      text-align: center;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 4px;
+      background: #ff7b00;
+      margin: 10px auto;
+    }
+
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .contact-card {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(10px);
+      padding: 40px 30px;
+      border-radius: 20px;
+      border: 1px solid rgba(0, 247, 255, 0.1);
+      text-align: center;
+      transition: 0.4s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-10px);
+      border-color: #00f7ff;
+      background: rgba(0, 247, 255, 0.05);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    }
+
+    .contact-card i {
+      font-size: 2.5rem;
+      color: #00f7ff;
+      margin-bottom: 20px;
+    }
+
+    .contact-card h3 {
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: #b0b0b0;
+      font-size: 1rem;
+      word-break: break-all;
+    }
+
+    .btn-send {
+      margin-top: 50px;
+      display: inline-block;
+      padding: 15px 40px;
+      background: #2506ad;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 15px rgba(37, 6, 173, 0.5);
+      transition: 0.3s;
+    }
+
+    .btn-send:hover {
+      background: #1a048a;
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(37, 6, 173, 0.7);
+    }
+
+    /* --- MOBILE RESPONSIVE --- */
+    @media (max-width: 992px) {
+      .menu-btn { display: block; z-index: 2001; }
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        background: #0a0f1c;
+        width: 60%;
+        height: 29vh;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 20px;
+        align-items: center;
+        gap: 20px;
+        transition: 0.3s ease-in-out;
+        border-left: 2px solid #00f7ff;
+      }
+      .nav-links.active { right: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="background-pattern"></div>
+
+  <nav>
+    <a href="#" class="logo">
+      <i class="fas fa-microchip" style="color: #00f7ff;"></i> 
+      Amosco<span>Portfolio</span>
+    </a>
+
+    <div class="menu-btn" id="menu-btn">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="nav-menu">
+      <li><a href="Home.html">Home</a></li>
+      <li><a href="Education.html">Education</a></li>
+      <li><a href="Skills.html">Skills</a></li>
+      <li><a href="Project.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="contact-section">
+    <h2 class="section-title">Contact Me</h2>
+    
+    <div class="contact-container">
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email Me</h3>
+        <p>erlindaamosco800@gmail.com</p>
+      </div>
+
+      <div class="contact-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>Location</h3>
+        <p>San Isidro, San Julian, Eastern Samar</p>
+      </div>
+
+      <div class="contact-card">
+        <i class="fas fa-phone-alt"></i>
+        <h3>Phone</h3>
+        <p>+63 9854648123</p>
+      </div>
+    </div>
+
+    <a href="mailto:erlindaamosco800@gmail.com" class="btn-send">
+      <i class="fas fa-paper-plane" style="margin-right: 10px;"></i> Send Message
+    </a>
+  </section>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const navMenu = document.getElementById('nav-menu');
+
+    menuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+      const icon = menuBtn.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-times');
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        const icon = menuBtn.querySelector('i');
+        icon.classList.add('fa-bars');
+        icon.classList.remove('fa-times');
+      });
+    });
+  </script>
+
+</body>
+</html>

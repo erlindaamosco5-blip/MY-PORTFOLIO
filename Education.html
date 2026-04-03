@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMOSCO Portfolio | Home</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0f1c;
+      color: #ffffff;
+      overflow-x: hidden;
+      line-height: 1.6;
+    }
+
+    #background-pattern {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-image: url('https://web.archive.org/web/20211201181512im_/https://jigarsable.vercel.app/static/media/particles.6e30a59a.png');
+      background-size: cover;
+      opacity: 0.2;
+      filter: invert(1);
+    }
+
+    /* NAVBAR */
+    nav {
+      padding: 0 10%;
+      height: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(10, 15, 28, 0.95);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 2000;
+      border-bottom: 1px solid rgba(0, 247, 255, 0.2);
+      backdrop-filter: blur(15px);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 24px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .logo span {
+      color: #00f7ff;
+      margin-left: 5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-links li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 16px;
+      transition: 0.3s;
+        }
+
+.nav-links li a.active {
+  color: #00f7ff;
+}
+    .menu-btn {
+      display: none;
+      font-size: 25px;
+      cursor: pointer;
+      color: #00f7ff;
+    }
+
+    /* CONTENT */
+    .home-content {
+      padding: 120px 10%;
+    }
+
+    .brief-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .info-box {
+      background: rgba(0, 247, 255, 0.05);
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      border: 1px solid rgba(0, 247, 255, 0.1);
+      transition: 0.3s;
+    }
+
+    .info-box:hover {
+      transform: translateY(-10px);
+      background: rgba(0, 247, 255, 0.1);
+    }
+
+    .info-box i {
+      font-size: 2.5rem;
+      color: #ff7b00;
+      margin-bottom: 15px;
+    }
+
+    .info-box h3 {
+      color: #00f7ff;
+      margin-bottom: 10px;
+    }
+
+    /* MOBILE */
+    @media (max-width: 992px) {
+      .menu-btn {
+        display: block;
+        z-index: 2001;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 80px;
+        right: -100%;
+        background: #0a0f1c;
+        width: 60%;
+        height: 29vh;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-top: 20px;
+        transition: 0.3s;
+        border-left: 2px solid #00f7ff;
+      }
+
+      .nav-links.active {
+        right: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="background-pattern"></div>
+
+<nav>
+  <a href="#" class="logo">
+    <i class="fas fa-microchip" style="color:#00f7ff;"></i>
+    Amosco<span>Portfolio</span>
+  </a>
+
+  <div class="menu-btn" id="menu-btn">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <ul class="nav-links" id="nav-menu">
+    <li><a href="Home.html">Home</a></li>
+    <li><a href="Education.html" class="active">Education</a></li>
+    <li><a href="Skills.html">Skills</a></li>
+    <li><a href="Project.html">Projects</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="home-content" id="about-section">
+        </p>
+      </div>
+
+      <div class="brief-info">
+        <div class="info-box">
+          <i class="fas fa-university"></i>
+          <h3>College</h3>
+          <p>BS Computer Engineering<br><strong>ESSU</strong><br>3rd Year Student</p>
+        </div>
+
+                <div class="info-box">
+          <i class="fas fa-laptop-code"></i>
+          <h3>High School</h3>
+          <p>
+              <strong>Junior High (Grade 8):</strong><br>
+            APEC Schools - C. Raymundo
+          </p>
+          <hr style="border: 0; border-top: 1px solid rgba(0, 247, 255, 0.1); margin: 10px 0;">
+          <p>
+             <strong>Senior High:</strong> ICT Strand<br>
+            Sta. Fe National HS (2022-2023)
+          </p><em>Graduated 2022-2023</em>
+        </div>
+
+
+                <div class="info-box">
+          <i class="fas fa-school"></i>
+          <h3>Early Education</h3>
+          <p>
+            <strong>Kindergarten:</strong><br>
+            Mangahan, Pasig City
+          </p>
+          <hr style="border: 0; border-top: 1px solid rgba(0, 247, 255, 0.1); margin: 10px 0;">
+          <p>
+            <strong>Elementary:</strong><br>
+            San Isidro, San Julian<br>
+            <em>Graduated 2016-2017</em>
+          </p>
+        </div>
+
+    </div>
+  </section>
+  <script>
+  const menuBtn = document.getElementById('menu-btn');
+  const navMenu = document.getElementById('nav-menu');
+
+  menuBtn.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+    const icon = menuBtn.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+  });
+
+  // ACTIVE CLICK EFFECT
+  const links = document.querySelectorAll('.nav-links a');
+
+  links.forEach(link => {
+    link.addEventListener('click', function () {
+
+      links.forEach(l => l.classList.remove('active'));
+      this.classList.add('active');
+
+      // close menu sa mobile
+      navMenu.classList.remove('active');
+      const icon = menuBtn.querySelector('i');
+      icon.classList.add('fa-bars');
+      icon.classList.remove('fa-times');
+    });
+  });
+</script>
+
+</body>
+</html>
